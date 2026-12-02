@@ -352,9 +352,8 @@ checksum = "sha256:a7fa9204c3f21869de0e3e6658ad8fbd119ade99de373d5791c3b72a7f343
 url = "https://nodejs.org/dist/v26.14.0/node-v26.14.0-linux-x64.tar.gz"
 
 [tools.node."platforms.linux-x64-musl"]
-checksum = "sha256:1e922b2dfe8f04a58e8af7c1f77caf0e346a5095a9f84a928c8a10cbfcb91c0e"
-url = "https://nodejs.org/dist/v26.14.0/node-v26.14.0.tar.gz"
-install = "source"
+checksum = "sha256:fc9dc1fe503d016738415448e8514d163a2db632ba10a96185bfc618f401520c"
+url = "https://unofficial-builds.nodejs.org/download/release/v26.14.0/node-v26.14.0-linux-x64-musl.tar.gz"
 
 [tools.node."platforms.macos-arm64"]
 checksum = "sha256:1c65aaa7d4f1a86e3448f09c536ea45f6e23e2ef472390eee080e9a8deb9a1fe"
@@ -463,50 +462,50 @@ url_api = "https://api.github.com/repos/suzuki-shunsuke/pinact/releases/assets/6
 provenance = "github-attestations"
 
 [[tools.pnpm]]
-version = "12.23.0"
+version = "12.25.1"
 backend = "aqua:pnpm/pnpm"
 specifiers = ["latest"]
 
 [tools.pnpm."platforms.linux-arm64"]
-checksum = "sha256:dd03f7616625ff8f13d952f641f0864a2300d73d0a751a682737615bd9f9a7a2"
-url = "https://github.com/pnpm/pnpm/releases/download/v12.23.0/pnpm-linux-arm64.tar.gz"
-url_api = "https://api.github.com/repos/pnpm/pnpm/releases/assets/779077152"
+checksum = "sha256:808a65b1794fd9da3f573e250694fd643c5c756c3c4dd54df36dafb165c710a3"
+url = "https://github.com/pnpm/pnpm/releases/download/v12.25.1/pnpm-linux-arm64.tar.gz"
+url_api = "https://api.github.com/repos/pnpm/pnpm/releases/assets/810135311"
 provenance = "github-attestations"
 
 [tools.pnpm."platforms.linux-arm64-musl"]
-checksum = "sha256:9b250672fd320ecd349510dc1ec60c3f1f21216b2b5dae637c2e228bf4f8fdd5"
-url = "https://github.com/pnpm/pnpm/releases/download/v12.23.0/pnpm-linux-arm64-musl.tar.gz"
-url_api = "https://api.github.com/repos/pnpm/pnpm/releases/assets/779077162"
+checksum = "sha256:300e60a1109d5b086a96b696c63d35bad1478f6a3f9145f3d6d9f64d0fd58cb9"
+url = "https://github.com/pnpm/pnpm/releases/download/v12.25.1/pnpm-linux-arm64-musl.tar.gz"
+url_api = "https://api.github.com/repos/pnpm/pnpm/releases/assets/810135312"
 provenance = "github-attestations"
 
 [tools.pnpm."platforms.linux-x64"]
-checksum = "sha256:b515e29f2ac1adc0fbe63173414a6682827baff24f17e7ad3476821bdef236ac"
-url = "https://github.com/pnpm/pnpm/releases/download/v12.23.0/pnpm-linux-x64.tar.gz"
-url_api = "https://api.github.com/repos/pnpm/pnpm/releases/assets/779077165"
+checksum = "sha256:390495e98adbed7ff00d8c2828d68ee39ad0b5bd95490e1e1be745e5fdbb7723"
+url = "https://github.com/pnpm/pnpm/releases/download/v12.25.1/pnpm-linux-x64.tar.gz"
+url_api = "https://api.github.com/repos/pnpm/pnpm/releases/assets/810135310"
 provenance = "github-attestations"
 
 [tools.pnpm."platforms.linux-x64-musl"]
-checksum = "sha256:bd5ccafed63753322371d24b6676fe9a773ef5f9961d22ea225c1b287be28d57"
-url = "https://github.com/pnpm/pnpm/releases/download/v12.23.0/pnpm-linux-x64-musl.tar.gz"
-url_api = "https://api.github.com/repos/pnpm/pnpm/releases/assets/779077157"
+checksum = "sha256:2c52728e059553e48cf8556c9a8d74baaa495f40f278cc8cbfe78fa360a76ad0"
+url = "https://github.com/pnpm/pnpm/releases/download/v12.25.1/pnpm-linux-x64-musl.tar.gz"
+url_api = "https://api.github.com/repos/pnpm/pnpm/releases/assets/810135321"
 provenance = "github-attestations"
 
 [tools.pnpm."platforms.macos-arm64"]
-checksum = "sha256:52bb314bf0d48928fc15126ccce42aa199275e29018bef112a04ae8acdcaaf14"
-url = "https://github.com/pnpm/pnpm/releases/download/v12.23.0/pnpm-darwin-arm64.tar.gz"
-url_api = "https://api.github.com/repos/pnpm/pnpm/releases/assets/779077158"
+checksum = "sha256:4085aac529c6583d0e6805079a4826faec4f1dbf7c6b5bceb178badf7b58d489"
+url = "https://github.com/pnpm/pnpm/releases/download/v12.25.1/pnpm-darwin-arm64.tar.gz"
+url_api = "https://api.github.com/repos/pnpm/pnpm/releases/assets/810135316"
 provenance = "github-attestations"
 
 [tools.pnpm."platforms.macos-x64"]
-checksum = "sha256:9655877c63f33bbb64508871e443fc05a5e4a87641c1becd83a45717a4b15d90"
-url = "https://github.com/pnpm/pnpm/releases/download/v12.23.0/pnpm-darwin-x64.tar.gz"
-url_api = "https://api.github.com/repos/pnpm/pnpm/releases/assets/779077167"
+checksum = "sha256:368bb745c246dd31c34b4173217f751a4b4f23aa1df5fbd8b8411e3fdf648c17"
+url = "https://github.com/pnpm/pnpm/releases/download/v12.25.1/pnpm-darwin-x64.tar.gz"
+url_api = "https://api.github.com/repos/pnpm/pnpm/releases/assets/810135315"
 provenance = "github-attestations"
 
 [tools.pnpm."platforms.windows-x64"]
-checksum = "sha256:1a954bdc1b15ff036294279391d01a09407b7d46ff972a59d81f23becce96c1c"
-url = "https://github.com/pnpm/pnpm/releases/download/v12.23.0/pnpm-win32-x64.zip"
-url_api = "https://api.github.com/repos/pnpm/pnpm/releases/assets/779077146"
+checksum = "sha256:729c9e30a2d00c1d8fb36e179e7e90d1d0da885da6ce4df8c22fb393c390d101"
+url = "https://github.com/pnpm/pnpm/releases/download/v12.25.1/pnpm-win32-x64.zip"
+url_api = "https://api.github.com/repos/pnpm/pnpm/releases/assets/810135329"
 provenance = "github-attestations"
 
 [[tools.python]]
@@ -515,38 +514,38 @@ backend = "core:python"
 specifiers = ["3.14.10"]
 
 [tools.python."platforms.linux-arm64"]
-checksum = "sha256:2f5df923b202f9054b665c4b4c6ee3fc08bf1ec46cc640bb68ec52aecc658d30"
-url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261124/cpython-3.14.10+20261124-aarch64-unknown-linux-gnu-install_only_stripped.tar.gz"
+checksum = "sha256:c621a9b25eeca6cd6f5d0d7c5b555c3a5d6035703986b0e14625cc181e83a34c"
+url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261201/cpython-3.14.10+20261201-aarch64-unknown-linux-gnu-install_only_stripped.tar.gz"
 provenance = "github-attestations"
 
 [tools.python."platforms.linux-arm64-musl"]
-checksum = "sha256:802d7af9b1cc34dd7c244fd779f942766fc5bc4b0552dce04761a182b8b46d95"
-url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261124/cpython-3.14.10+20261124-aarch64-unknown-linux-musl-install_only_stripped.tar.gz"
+checksum = "sha256:72c9726dfecc8f596cfbbd98284e668e03a8474c190e4f912f579c3dce0b35b2"
+url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261201/cpython-3.14.10+20261201-aarch64-unknown-linux-musl-install_only_stripped.tar.gz"
 provenance = "github-attestations"
 
 [tools.python."platforms.linux-x64"]
-checksum = "sha256:73ee0629c19e9f87077f318cd50d7e703137c274479ce8e8fd5723e75c86c9bc"
-url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261124/cpython-3.14.10+20261124-x86_64-unknown-linux-gnu-install_only_stripped.tar.gz"
+checksum = "sha256:5fb0ad8fb10728de5e0edc7d70b816263cbeed6760cea9d0bcd9846fd2039589"
+url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261201/cpython-3.14.10+20261201-x86_64-unknown-linux-gnu-install_only_stripped.tar.gz"
 provenance = "github-attestations"
 
 [tools.python."platforms.linux-x64-musl"]
-checksum = "sha256:2a72041fae1fad4084e976a86ea64c0afec3d3b8ef76042d7e98c99d11032710"
-url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261124/cpython-3.14.10+20261124-x86_64-unknown-linux-musl-install_only_stripped.tar.gz"
+checksum = "sha256:9ecf72d5d85a8365e2d981eeb36bc6a9d16c1de371ef7c3fb9d07eee0ee4f6e0"
+url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261201/cpython-3.14.10+20261201-x86_64-unknown-linux-musl-install_only_stripped.tar.gz"
 provenance = "github-attestations"
 
 [tools.python."platforms.macos-arm64"]
-checksum = "sha256:81fca81fcc8a715288fd12286b66bbdaaf4a0db6818bc91826ddbcffae2ac2cf"
-url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261124/cpython-3.14.10+20261124-aarch64-apple-darwin-install_only_stripped.tar.gz"
+checksum = "sha256:3106ec6408d5b9ebbb759ca09a1206e5191223d571af57de5fb34fe8c30fa703"
+url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261201/cpython-3.14.10+20261201-aarch64-apple-darwin-install_only_stripped.tar.gz"
 provenance = "github-attestations"
 
 [tools.python."platforms.macos-x64"]
-checksum = "sha256:8198777467d9d3900417dc1cfd9d512956deaebabe293d08aea5cfa5c70d6957"
-url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261124/cpython-3.14.10+20261124-x86_64-apple-darwin-install_only_stripped.tar.gz"
+checksum = "sha256:644e71fbc22f61118444e0efaa3a20ef1d427c4ebe345916acded7f02f44d8ad"
+url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261201/cpython-3.14.10+20261201-x86_64-apple-darwin-install_only_stripped.tar.gz"
 provenance = "github-attestations"
 
 [tools.python."platforms.windows-x64"]
-checksum = "sha256:72d45d2d16c509293999550c684003b0411ab9ec6e473675d1df2af5be050790"
-url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261124/cpython-3.14.10+20261124-x86_64-pc-windows-msvc-install_only_stripped.tar.gz"
+checksum = "sha256:9da2532eff1a9e6615487c342e62dfc023ade01e7c1d55e87ad68b2a034599d3"
+url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261201/cpython-3.14.10+20261201-x86_64-pc-windows-msvc-install_only_stripped.tar.gz"
 provenance = "github-attestations"
 
 [[tools.shfmt]]
@@ -684,96 +683,96 @@ url = "https://github.com/go-task/task/releases/download/v3.54.0/task_windows_am
 url_api = "https://api.github.com/repos/go-task/task/releases/assets/604090005"
 
 [[tools.typos]]
-version = "1.52.2"
+version = "1.53.0"
 backend = "aqua:crate-ci/typos"
 specifiers = ["latest"]
 
 [tools.typos."platforms.linux-arm64"]
-checksum = "sha256:f2f54b567f5f4688f000f1bf85c585ee22cce3b55befc9418bcdd4c5adc16595"
+checksum = "sha256:836dc050ba38f728ec8ed35ecb6d47d2959a8a6a9f22003c2dac0e08e605f7e6"
 checksum_source = "mise-versions"
-url = "https://github.com/crate-ci/typos/releases/download/v1.52.2/typos-v1.52.2-aarch64-unknown-linux-musl.tar.gz"
-url_api = "https://api.github.com/repos/crate-ci/typos/releases/assets/733786825"
+url = "https://github.com/crate-ci/typos/releases/download/v1.53.0/typos-v1.53.0-aarch64-unknown-linux-musl.tar.gz"
+url_api = "https://api.github.com/repos/crate-ci/typos/releases/assets/815613697"
 
 [tools.typos."platforms.linux-arm64-musl"]
-checksum = "sha256:f2f54b567f5f4688f000f1bf85c585ee22cce3b55befc9418bcdd4c5adc16595"
+checksum = "sha256:836dc050ba38f728ec8ed35ecb6d47d2959a8a6a9f22003c2dac0e08e605f7e6"
 checksum_source = "mise-versions"
-url = "https://github.com/crate-ci/typos/releases/download/v1.52.2/typos-v1.52.2-aarch64-unknown-linux-musl.tar.gz"
-url_api = "https://api.github.com/repos/crate-ci/typos/releases/assets/733786825"
+url = "https://github.com/crate-ci/typos/releases/download/v1.53.0/typos-v1.53.0-aarch64-unknown-linux-musl.tar.gz"
+url_api = "https://api.github.com/repos/crate-ci/typos/releases/assets/815613697"
 
 [tools.typos."platforms.linux-x64"]
-checksum = "sha256:3b13d1291281d39d01822e54035636487a7a0f228e70097899b1e33aeb0e7e93"
+checksum = "sha256:e9f7ad767336661a22b4977e929bdb8fef3d3d1ddb630e0cace651058e762681"
 checksum_source = "mise-versions"
-url = "https://github.com/crate-ci/typos/releases/download/v1.52.2/typos-v1.52.2-x86_64-unknown-linux-musl.tar.gz"
-url_api = "https://api.github.com/repos/crate-ci/typos/releases/assets/733787189"
+url = "https://github.com/crate-ci/typos/releases/download/v1.53.0/typos-v1.53.0-x86_64-unknown-linux-musl.tar.gz"
+url_api = "https://api.github.com/repos/crate-ci/typos/releases/assets/815616265"
 
 [tools.typos."platforms.linux-x64-musl"]
-checksum = "sha256:3b13d1291281d39d01822e54035636487a7a0f228e70097899b1e33aeb0e7e93"
+checksum = "sha256:e9f7ad767336661a22b4977e929bdb8fef3d3d1ddb630e0cace651058e762681"
 checksum_source = "mise-versions"
-url = "https://github.com/crate-ci/typos/releases/download/v1.52.2/typos-v1.52.2-x86_64-unknown-linux-musl.tar.gz"
-url_api = "https://api.github.com/repos/crate-ci/typos/releases/assets/733787189"
+url = "https://github.com/crate-ci/typos/releases/download/v1.53.0/typos-v1.53.0-x86_64-unknown-linux-musl.tar.gz"
+url_api = "https://api.github.com/repos/crate-ci/typos/releases/assets/815616265"
 
 [tools.typos."platforms.macos-arm64"]
-checksum = "sha256:b8e7b8b81f28cc808fd763b6d935536e15ba1ef72613bbb6d628b58a891da7ef"
+checksum = "sha256:a4877e9ec7062dcd4115a65184c31452dbdc59f06e42c81e13a2230710d92717"
 checksum_source = "mise-versions"
-url = "https://github.com/crate-ci/typos/releases/download/v1.52.2/typos-v1.52.2-aarch64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/crate-ci/typos/releases/assets/733789873"
+url = "https://github.com/crate-ci/typos/releases/download/v1.53.0/typos-v1.53.0-aarch64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/crate-ci/typos/releases/assets/815617361"
 
 [tools.typos."platforms.macos-x64"]
-checksum = "sha256:2c1e5cd3be644005d27543d7d83a32dbba36eb285bc12678818709938a63a988"
+checksum = "sha256:5324d78ad8e0ee0579e515fdfb473c5730b5c76ebbc3da99832f5c48bd08e3b2"
 checksum_source = "mise-versions"
-url = "https://github.com/crate-ci/typos/releases/download/v1.52.2/typos-v1.52.2-x86_64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/crate-ci/typos/releases/assets/733789561"
+url = "https://github.com/crate-ci/typos/releases/download/v1.53.0/typos-v1.53.0-x86_64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/crate-ci/typos/releases/assets/815615423"
 
 [tools.typos."platforms.windows-x64"]
-checksum = "sha256:ab79036832cea0f2a21aa947731d39512250cc0f7a6a2f6add26262738a8cc11"
+checksum = "sha256:275d91f4f695cd26a1f296154e4073ff1efbbe7ebbdd6d041ed5cd5dd96ebf1b"
 checksum_source = "mise-versions"
-url = "https://github.com/crate-ci/typos/releases/download/v1.52.2/typos-v1.52.2-x86_64-pc-windows-msvc.zip"
-url_api = "https://api.github.com/repos/crate-ci/typos/releases/assets/733790297"
+url = "https://github.com/crate-ci/typos/releases/download/v1.53.0/typos-v1.53.0-x86_64-pc-windows-msvc.zip"
+url_api = "https://api.github.com/repos/crate-ci/typos/releases/assets/815616739"
 
 [[tools.usage]]
-version = "7.4.1"
+version = "7.5.0"
 backend = "packslip:github.com/jdx/usage"
 specifiers = ["latest"]
 
 [tools.usage."platforms.linux-arm64"]
-checksum = "sha256:c2a8631b5c0601580a3d0908ac1dfddcee5e45f27f35981bf9f09c653c7608cd"
-url = "https://github.com/jdx/usage/releases/download/v7.4.1/usage-aarch64-unknown-linux-gnu.tar.gz"
+checksum = "sha256:ad85eec2668ab5e44354cf3a5eafcaa62d5736d91755cb25a8d20d19c8d50bc2"
+url = "https://github.com/jdx/usage/releases/download/v7.5.0/usage-aarch64-unknown-linux-gnu.tar.gz"
 signer = "sigstore-oidc:https://github.com/jdx/usage/.github/workflows/publish-cli.yml"
 repository_ids = { repository = "677629099" }
 
 [tools.usage."platforms.linux-arm64-musl"]
-checksum = "sha256:9683435e8c77ed19413e10556e2ad4e97a2e780c59ef7408992eba4b631c3403"
-url = "https://github.com/jdx/usage/releases/download/v7.4.1/usage-aarch64-unknown-linux-musl.tar.gz"
+checksum = "sha256:f1a3335eea040e6331a7bbd280e54b15a03a84edd379f8d2ed0f4e4e9365b34f"
+url = "https://github.com/jdx/usage/releases/download/v7.5.0/usage-aarch64-unknown-linux-musl.tar.gz"
 signer = "sigstore-oidc:https://github.com/jdx/usage/.github/workflows/publish-cli.yml"
 repository_ids = { repository = "677629099" }
 
 [tools.usage."platforms.linux-x64"]
-checksum = "sha256:4d21ce353b671d4aa4bbf4bb2719ae15c9a82d6d2268516d24f7eb5dd061533d"
-url = "https://github.com/jdx/usage/releases/download/v7.4.1/usage-x86_64-unknown-linux-gnu.tar.gz"
+checksum = "sha256:b9968b6f7d94d5eae0541fba65f1eb5b7c01ba5c47b04654b4e1edcc73611cde"
+url = "https://github.com/jdx/usage/releases/download/v7.5.0/usage-x86_64-unknown-linux-gnu.tar.gz"
 signer = "sigstore-oidc:https://github.com/jdx/usage/.github/workflows/publish-cli.yml"
 repository_ids = { repository = "677629099" }
 
 [tools.usage."platforms.linux-x64-musl"]
-checksum = "sha256:5b2ff85406de4a7e13ccac16f26a40df86b9e85ab6d96b098a4b725eeef889d7"
-url = "https://github.com/jdx/usage/releases/download/v7.4.1/usage-x86_64-unknown-linux-musl.tar.gz"
+checksum = "sha256:455e15185a071fb4bf7ea45d9396ac2b2e8bb21aafe9ecfffb73c0190323e77c"
+url = "https://github.com/jdx/usage/releases/download/v7.5.0/usage-x86_64-unknown-linux-musl.tar.gz"
 signer = "sigstore-oidc:https://github.com/jdx/usage/.github/workflows/publish-cli.yml"
 repository_ids = { repository = "677629099" }
 
 [tools.usage."platforms.macos-arm64"]
-checksum = "sha256:c10054cc2649a25c9a88522f8c891166f3a3151fe2cd1b20ebde3194a938ae91"
-url = "https://github.com/jdx/usage/releases/download/v7.4.1/usage-universal-apple-darwin.tar.gz"
+checksum = "sha256:f268ccc44afb585ff45235e14f2c1adbe74cec0d06fccdfdc12be60c6cfb70f0"
+url = "https://github.com/jdx/usage/releases/download/v7.5.0/usage-universal-apple-darwin.tar.gz"
 signer = "sigstore-oidc:https://github.com/jdx/usage/.github/workflows/publish-cli.yml"
 repository_ids = { repository = "677629099" }
 
 [tools.usage."platforms.macos-x64"]
-checksum = "sha256:c10054cc2649a25c9a88522f8c891166f3a3151fe2cd1b20ebde3194a938ae91"
-url = "https://github.com/jdx/usage/releases/download/v7.4.1/usage-universal-apple-darwin.tar.gz"
+checksum = "sha256:f268ccc44afb585ff45235e14f2c1adbe74cec0d06fccdfdc12be60c6cfb70f0"
+url = "https://github.com/jdx/usage/releases/download/v7.5.0/usage-universal-apple-darwin.tar.gz"
 signer = "sigstore-oidc:https://github.com/jdx/usage/.github/workflows/publish-cli.yml"
 repository_ids = { repository = "677629099" }
 
 [tools.usage."platforms.windows-x64"]
-checksum = "sha256:ee863aa1a1173fa84dbaa9707f52c14fcc3115e283eb6b842979cc5a38ba6fc8"
-url = "https://github.com/jdx/usage/releases/download/v7.4.1/usage-x86_64-pc-windows-msvc.zip"
+checksum = "sha256:751a94d25e3c554e3c2d04b6997480dc8052dc57fb3d6b4baf6feca0a8367667"
+url = "https://github.com/jdx/usage/releases/download/v7.5.0/usage-x86_64-pc-windows-msvc.zip"
 signer = "sigstore-oidc:https://github.com/jdx/usage/.github/workflows/publish-cli.yml"
 repository_ids = { repository = "677629099" }
 
