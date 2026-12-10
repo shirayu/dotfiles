@@ -53,6 +53,7 @@ source "$ZSH_SETTING_PATH/zshrc.herdr"
 source "$ZSH_SETTING_PATH/zshrc.mise"
 
 if [[ -z "$TMUX" && -z "$HERDR_ENV" ]]; then
+    alias "hd=herdr"
     if command -v herdr >/dev/null 2>&1; then
         herdr
     elif command -v tmux >/dev/null 2>&1; then
