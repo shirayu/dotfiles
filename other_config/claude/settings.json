@@ -1,22 +1,23 @@
 {
-  "cleanupPeriodDays": 3650,
-  "env": {
-    "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "true"
-  },
-  "includeCoAuthoredBy": false,
-  "permissions": {
-    "allow": [],
-    "deny": []
-  },
-  "statusLine": {
-    "type": "command",
-    "command": "python3 \"$HOME/.local/bin/claude-statusline.py\""
-  },
-  "alwaysThinkingEnabled": false,
-  "effortLevel": "medium",
-  "awaySummaryEnabled": false,
-  "tui": "fullscreen",
-  "autoMemoryEnabled": false,
-  "skipDangerousModePermissionPrompt": true,
-  "model": "sonnet"
+    "idleCompaction": false,
+    "cleanupPeriodDays": 3650,
+    "env": {
+        "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "true"
+    },
+    "includeCoAuthoredBy": false,
+    "permissions": {
+        "allow": [],
+        "deny": []
+    },
+    "statusLine": {
+        "type": "command",
+        "command": "python3 \"$HOME/.local/bin/claude-statusline.py\""
+    },
+    "alwaysThinkingEnabled": false,
+    "effortLevel": "medium",
+    "awaySummaryEnabled": false,
+    "tui": "fullscreen",
+    "autoMemoryEnabled": false,
+    "skipDangerousModePermissionPrompt": true,
+    "model": "sonnet"
 }
